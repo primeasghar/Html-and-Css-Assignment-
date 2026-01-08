@@ -1,0 +1,130 @@
+*{
+    margin: 0;
+    padding: 0;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+#container{
+    height: 120px;
+    width: 100%;
+    background-color: black;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+#logo{
+    color: rgb(255, 234, 0);
+    text-shadow: 0.6rem 0.3rem 10px rgb(236, 255, 92);
+    margin-left: 15px;
+    cursor: pointer;
+    font-size: 2.3rem;
+}
+ul{
+    width: 40%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+li a {
+    display: inline-block;
+    color: rgb(200, 255, 0);
+    text-decoration: none;
+    transition: transform 0.3s ease, color 0.3s ease, text-shadow 0.3s ease;
+}
+
+li a:hover{
+    color: rgb(255, 221, 0);
+    transform: scale(1.1);
+    text-shadow: 0.3rem 0.5rem 5px rgb(230, 255, 2);
+}
+#search-box{
+    width: 25%;
+    display: flex;
+    align-items: center;
+    justify-content: space-evenly;
+}
+#search{
+    background-color: rgb(255, 255, 207);
+    color: black;
+    font-weight: bold;
+}
+button{
+    width: 6em;
+    color: rgb(62, 62, 62);
+    background-color: yellow;
+    font-weight: bold;
+    font-style: normal;
+    font-size: large;
+    cursor: pointer;
+    border-radius: 12px;
+    border: none;
+}
+button:hover{
+    color: black;
+    background-color: rgb(255, 208, 0);
+}
+#main{
+    width: 100em;
+    height: 80em;
+    background-image: url(image/amazon.jpg);
+    background-size: cover;
+}
+.nav-animation {
+    animation-name: nav-ani;
+    animation-duration: 0.6s;
+    animation-delay: 0.2s;
+    animation-timing-function: ease-out;
+    animation-fill-mode: forwards;
+}
+@keyframes nav-ani {
+    from {
+        transform: translateY(60px); 
+        opacity: 0;
+    }
+    to {
+        transform: translateY(0); 
+        opacity: 1;
+    }
+}
+
+.box{
+   background-color: aqua;
+   display: flex;
+   justify-content: center;
+   align-items: center;
+    width: 100px;
+    height: 100px;
+    animation-name: myframe;
+    animation-duration: 4s;
+    animation-delay:0.5s ;
+    position: relative;
+    animation-iteration-count: infinite;
+
+}
+@keyframes myframe{
+    0%{background-color: red;
+        top: 0px;
+        left: 0px;
+  
+    }
+    25%{
+        background-color: blue;
+        top: 0px;
+        left: 500px ;
+    }
+    50%{
+        background-color: yellow;
+        top: 430px;
+        left: 500px;
+    }
+    75%{
+        background-color: blueviolet;
+        top: 430px;
+        left: 0px ;
+    }
+    100%{
+        background-color: green;
+        top: 0px;
+        left: 0px;
+    }
+}
